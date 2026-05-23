@@ -1,7 +1,7 @@
 import axios from 'axios';
 import * as SecureStore from 'expo-secure-store';
 
-const API_BASE = 'https://transporto-api-production.up.railway.app/api';
+const API_BASE = 'https://gk.shreevi.in/api';
 
 const api = axios.create({
   baseURL: API_BASE,
